@@ -46,3 +46,16 @@ input {
 button:hover {
     opacity: 0.8;
 }
+.clock-btn {
+  padding: 10px 20px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.clock-btn:hover {
+  background: #00aa88;
+}
